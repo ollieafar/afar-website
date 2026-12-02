@@ -415,7 +415,7 @@ body[data-acc="fill"] .D .blue{background:linear-gradient(100deg,#1f48ff,#8a5cf6
 .pchips span{border:1.5px solid var(--ink);border-radius:999px;padding:10px 18px;font:800 22px/1 var(--disp);text-transform:uppercase}
 
 .rollsec{padding-block:clamp(60px,8vw,110px) 0}
-.rollh{font-size:clamp(46px,9vw,140px);display:flex;flex-wrap:wrap;gap:0 .25em;align-items:flex-start}
+.rollh{font-size:clamp(46px,9vw,140px);display:flex;flex-wrap:wrap;gap:0 .25em;align-items:flex-start;line-height:.86}
 .nav a{display:inline-flex;align-items:center;gap:7px;position:relative}
 .nav svg,.tabbar svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .ndot{position:absolute;top:6px;left:24px;width:7px;height:7px;border-radius:50%;background:var(--hot);border:1.5px solid #fff}
@@ -478,9 +478,9 @@ body[data-acc="none"] .D .pic{display:none}
 @media(max-width:700px){.gh{flex-direction:column}.gh p{text-align:left}}
 .hh .ln>span{white-space:nowrap}
 .D .pic{flex:none;width:1.9em;height:.72em;border-radius:999px;align-self:center}
-.roll{display:inline-block;height:1em;overflow:hidden;vertical-align:top}
+.roll{display:inline-block;height:.86em;overflow:hidden;vertical-align:top}
 .roll .reel{display:flex;flex-direction:column;transition:transform 1s cubic-bezier(.76,0,.24,1)}
-.roll .reel span{display:block;height:1em;line-height:1em}
+.roll .reel span{display:block;height:.86em;line-height:.86em}
 .ticker{border-block:1px solid var(--line);padding-block:22px}
 .ticker>div{animation-duration:45s}
 .ticker span{font:700 clamp(20px,2.4vw,30px)/1 var(--disp);text-transform:uppercase;vertical-align:middle}
@@ -524,6 +524,20 @@ body[data-acc="none"] .D .pic{display:none}
 .D .pic::after{content:"";position:absolute;inset:0;background:var(--blue);mix-blend-mode:color}
 .mails{display:grid;gap:10px;margin-top:26px}.mails .mailrow{margin-top:0;display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;border:1.5px solid #e3e5ea;border-radius:12px;padding:14px 18px;transition:border-color .2s,background .2s}.mails .mailrow:hover{border-color:var(--blue);background:#f3f5ff}.mails small{font:500 11px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--mute);min-width:12em}.mails code{font:600 16px var(--body)}.mails i{margin-left:auto;font-style:normal;color:var(--blue)}
 .hx-sub{font:900 clamp(26px,3.2vw,52px)/1 var(--disp);text-transform:uppercase;margin:.5em 0 0;color:#fff}
+.wk{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin:-6px 0 28px}
+.nlab{font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.wk ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.wk li{border:1.5px solid var(--ink);border-radius:6px;padding:7px 12px;font:600 14px/1 var(--body);transition:background .2s,color .2s}
+.wk li:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+.beyond{margin:28px 0 0;padding-top:20px;border-top:1px solid #e3e5ea;color:var(--mute);font-size:16px;max-width:70ch}
+.beyond b{color:var(--ink)}.beyond a{color:var(--blue);font-weight:600;white-space:nowrap}
+.D .pic{display:none!important}
+.prof{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)!important;align-items:start!important;padding-block:12px 60px!important}
+.prof>.ph{position:sticky;top:96px;border-radius:12px}
+.prof h1{font-size:clamp(48px,6vw,96px)!important}
+.prof .pblurb{font-size:clamp(16px,1.3vw,18px);max-width:60ch}
+@media(max-width:800px){.prof{grid-template-columns:1fr!important}.prof>.ph{position:relative;top:0;aspect-ratio:4/5}}
+img.tp.fit[src*="povtravel"]{background:#fff}
 </style>
 
 </head>
@@ -596,19 +610,15 @@ body[data-acc="none"] .D .pic{display:none}
   </div></section>
 
 
-  <section class="band"><div class="wrap">
-    <p class="tag" style="color:#cfd9ff">Global network</p>
-    <h2 class="D">Connected<br>beyond our<br>roster.</h2>
-    <div class="prose" style="color:#fff"><p>Our network extends well beyond the talent we represent.</p><p>Through established relationships with creators, media, brands and industry partners around the world, we can source the right people for a campaign, wherever it needs to reach.</p></div>
-  </div></section>
-
   <section class="blk rollsec"><div class="wrap">
     <h2 class="D rollh" aria-label="We take creators, brands and talent afar."><span aria-hidden="true">We take</span> <span class="roll" id="roll" aria-hidden="true"><span class="reel"><span>creators</span><span>brands</span><span>talent</span><span>ideas</span><span>stories</span><span>creators</span></span></span> <span class="blue" aria-hidden="true">afar.</span></h2>
   </div></section>
 
   <section class="blk"><div class="wrap">
     <div class="sh"><h2 class="D">The roster</h2><a class="pill g" href="#talent">See all talent →</a></div>
+    <div class="wk"><span class="nlab">We work across</span><ul><li>Travel</li><li>Lifestyle</li><li>Entertainment</li><li>Reality TV</li><li>Fashion &amp; beauty</li><li>Fitness</li><li>Food</li><li>Creative direction</li><li>Destination media</li></ul></div>
     <div class="tal" id="homeTal"></div>
+    <p class="beyond"><b>Beyond the roster —</b> we also tap a global network of creators, media and industry partners to find the right people for any campaign, wherever it needs to reach. <a href="#contact">Ask us →</a></p>
   </div></section>
 
   <section class="blk close"><div class="wrap">
@@ -837,6 +847,22 @@ body[data-acc="none"] .D .pic{display:none}
   </div>
   
 </div>
+<div class="page" data-page="t-povtravel" hidden>
+  <div class="wrap">
+    <a class="back" href="#talent">← All talent</a>
+    <div class="prof">
+      <div class="ph hov" style="background:#fff;border:1px solid #e3e5ea"><img class="tp fit" src="img/talent/povtravel.jpg" alt="" style="background:#fff"></div>
+      <div>
+        <p class="tag live"><b></b>Media Brand</p>
+        <h1 class="D" style="margin-top:14px">Our POV<br><span class="blue">Travel</span></h1>
+        <p class="pblurb">A travel media brand sharing destinations, trips and experiences from a first-person point of view, for travellers looking for their next place to go.</p>
+        <p class="lh2">Niches</p><div class="niches"><span>Travel</span><span>Destinations</span></div>
+        <p class="lh2">Find Our POV Travel</p><div class="socs"><a class="soc" href="https://www.instagram.com/ourpovtravel/" target="_blank" rel="noopener"><small>Instagram</small><b>@ourpovtravel</b><i>↗</i></a><a class="soc" href="https://www.tiktok.com/@ourpovtravel" target="_blank" rel="noopener"><small>TikTok</small><b>@ourpovtravel</b><i>↗</i></a></div>
+        <div class="acts" style="margin-top:26px"><a class="pill b" href="#contact">Enquire about Our POV Travel →</a><a class="pill g" href="#contact">Request Media Kit →</a></div>
+      </div>
+    </div>
+  </div>
+</div>
 <div class="page" data-page="t-balibuddies" hidden>
   <div class="wrap">
     <a class="back" href="#talent">← All talent</a>
@@ -971,19 +997,17 @@ document.querySelectorAll('.logo-slot').forEach(s=>s.innerHTML=LOGO);
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* ---- roster data (one place to edit) ---- */
-const TALENT=[{"n": "Sophie Lauren Mills", "t": "Digital Creator", "k": "creator", "g": "g1", "link": "#t-sophie", "img": "sophie", "niche": "Love Island AU \u00b7 Fashion & Beauty \u00b7 Young Mum & Family"},{"n": "Maddison Lambert", "t": "Digital Creator", "k": "creator", "g": "g2", "link": "#t-maddison", "img": "maddison", "niche": "Travel Hacks \u00b7 Young Mum & Family"},{"n": "Ondreaz Lopez", "t": "Digital Creator", "k": "creator", "g": "g4", "link": "#t-ondreaz", "img": "ondreaz", "niche": "Entertainment \u00b7 Hybrid Training"},{"n": "Jetsetting Jacki", "t": "Digital Creator", "k": "creator", "g": "g3", "link": "#t-jacki", "img": "jacki", "niche": "Travel \u00b7 Southeast Asia"},{"n": "Montana On Tour", "t": "Digital Creator", "k": "creator", "g": "g6", "link": "#t-montana", "img": "montana", "niche": "Travel \u00b7 Food"},{"n": "Isabella Duric", "t": "Digital Creator", "k": "creator", "g": "g2", "link": "#t-isabella", "img": "isabella", "niche": "Fashion \u00b7 Lifestyle"},{"n": "Bali Buddies", "t": "Media Brand", "k": "media", "g": "g4", "link": "#t-balibuddies", "img": "balibuddies", "niche": "Bali \u00b7 Travel"}];
+const TALENT=[{"n": "Sophie Lauren Mills", "t": "Digital Creator", "k": "creator", "g": "g1", "link": "#t-sophie", "img": "sophie", "niche": "Love Island AU \u00b7 Fashion & Beauty \u00b7 Young Mum & Family"},{"n": "Maddison Lambert", "t": "Digital Creator", "k": "creator", "g": "g2", "link": "#t-maddison", "img": "maddison", "niche": "Travel Hacks \u00b7 Young Mum & Family"},{"n": "Ondreaz Lopez", "t": "Digital Creator", "k": "creator", "g": "g4", "link": "#t-ondreaz", "img": "ondreaz", "niche": "Entertainment \u00b7 Hybrid Training"},{"n": "Jetsetting Jacki", "t": "Digital Creator", "k": "creator", "g": "g3", "link": "#t-jacki", "img": "jacki", "niche": "Travel \u00b7 Southeast Asia"},{"n": "Montana On Tour", "t": "Digital Creator", "k": "creator", "g": "g6", "link": "#t-montana", "img": "montana", "niche": "Travel \u00b7 Food"},{"n": "Isabella Duric", "t": "Digital Creator", "k": "creator", "g": "g2", "link": "#t-isabella", "img": "isabella", "niche": "Fashion \u00b7 Lifestyle"},{"n": "Bali Buddies", "t": "Media Brand", "k": "media", "g": "g4", "link": "#t-balibuddies", "img": "balibuddies", "niche": "Bali \u00b7 Travel"},{"n": "Our POV Travel", "t": "Media Brand", "k": "media", "g": "g3", "link": "#t-povtravel", "img": "povtravel", "niche": "Travel \u00b7 Destinations"}];
 const GROUPS=[['creator','Digital Creators','Creators working across fashion, lifestyle, travel, beauty, culture and more.'],['media','Media Brands','Established media platforms, blogs and digital publications with engaged audiences and strong editorial perspectives.'],['public','Public Figures','Personalities, speakers, founders and public figures working across media, business and culture.']];
-const TPOS={"sophie": "center 30%", "maddison": "center 30%", "ondreaz": "center 35%", "jacki": "center 40%", "montana": "center 30%", "isabella": "center 25%", "balibuddies": "contain"};const TIMG=(k,n)=>TPOS[k]==='contain'?`<img class="tp fit" src="img/talent/${k}.jpg" alt="${n}" loading="lazy">`:`<img class="tp" src="img/talent/${k}.jpg" alt="${n}" loading="lazy" style="object-position:${TPOS[k]}">`;
+const TPOS={"sophie": "center 30%", "maddison": "center 30%", "ondreaz": "center 35%", "jacki": "center 40%", "montana": "center 30%", "isabella": "center 25%", "balibuddies": "contain", "povtravel": "contain"};const TIMG=(k,n)=>TPOS[k]==='contain'?`<img class="tp fit" src="img/talent/${k}.jpg" alt="${n}" loading="lazy">`:`<img class="tp" src="img/talent/${k}.jpg" alt="${n}" loading="lazy" style="object-position:${TPOS[k]}">`;
 const card=(p)=>`<div class="card hov"><a href="${p.link||'#talent'}" data-cur="Profile" class="ph ${p.g}" style="display:block">${p.img?TIMG(p.img,p.n):'<span class="bars"><i></i><i></i><i></i></span><span class="lbl">Photo</span>'}</a><div class="meta"><div><strong>${p.n}</strong><span class="tag">${p.niche}</span></div><a class="arrow" href="${p.link||'#talent'}" aria-label="View ${p.n}">↗</a></div></div>`;
 const join=(t,s)=>`<div class="card join"><a href="#representation" class="ph" data-cur="Apply"><span style="display:grid;justify-items:center;gap:8px"><b>+</b><span class="tag">${t}</span></span></a><div class="meta"><div><strong>Join the roster</strong><span class="tag">${s}</span></div></div></div>`;
 document.getElementById('homeTal').innerHTML=TALENT.map(card).join('');
-document.getElementById('groups').innerHTML=GROUPS.map(([k,label,desc])=>{const ps=TALENT.filter(p=>p.k===k);
-  const extra=k==='public'?join('Speakers, founders, personalities','Apply for representation'):'';
-  return `<div class="grp" data-g="${k}"><div class="gh"><h3 class="D">${label}</h3><p>${desc}</p></div><div class="tal">${ps.map(card).join('')}${extra}</div></div>`}).join('');
+document.getElementById('groups').innerHTML=`<div class="tal" id="allTal">${TALENT.map(p=>card(p).replace('<div class="card hov"',`<div class="card hov" data-k="${p.k}"`)).join('')}${join('Creators, media brands, public figures','Apply for representation')}</div>`;
 document.querySelectorAll('#filters button').forEach(b=>{
   const f=b.dataset.f;
   b.onclick=()=>{document.querySelectorAll('#filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));
-    document.querySelectorAll('.grp').forEach(g=>g.hidden=!(f==='all'||g.dataset.g===f))};
+    document.querySelectorAll('#allTal .card[data-k]').forEach(c=>c.hidden=!(f==='all'||c.dataset.k===f))};
 });
 document.addEventListener('click',e=>{const b=e.target.closest('.fb,.fb2');if(!b)return;e.preventDefault();b.classList.toggle('on');const on=b.classList.contains('on');b.textContent=on?'✓ Following':(b.classList.contains('fb2')?'+ Follow':'Follow')});
 
@@ -1050,7 +1074,7 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>{k=(k
 (()=>{const P=['ondreaz','isabella','jacki','montana','maddison'];document.querySelectorAll('.D .pic').forEach((el,i)=>{el.style.backgroundImage=`url(img/talent/${P[i%P.length]}.jpg)`})})();
 /* ---- rolling word ---- */
 const reel=document.querySelector('#roll .reel');let ri=0;
-if(reel&&!reduce){const rn=reel.children.length;setInterval(()=>{ri++;reel.style.transition='';reel.style.transform=`translateY(${-ri}em)`;if(ri===rn-1)setTimeout(()=>{reel.style.transition='none';reel.style.transform='translateY(0)';ri=0},1000)},2200)}
+if(reel&&!reduce){const rn=reel.children.length;setInterval(()=>{ri++;reel.style.transition='';reel.style.transform=`translateY(${-ri*.86}em)`;if(ri===rn-1)setTimeout(()=>{reel.style.transition='none';reel.style.transform='translateY(0)';ri=0},1000)},2200)}
 /* ---- header border + mobile menu ---- */
 const top_=document.getElementById('top');
 addEventListener('scroll',()=>{top_.classList.toggle('sc',scrollY>10);const m=document.documentElement.scrollHeight-innerHeight;document.getElementById('prog').style.transform=`scaleX(${m>0?scrollY/m:0})`},{passive:true});
