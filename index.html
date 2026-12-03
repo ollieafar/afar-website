@@ -556,6 +556,82 @@ img.tp.fit[src*="povtravel"]{background:#fff}
 .cpanel b{font:800 clamp(30px,3.6vw,54px)/.95 var(--disp);text-transform:none;transition:color .2s}
 .cpanel a:hover b{color:var(--ink)}
 .cnote{margin:0;color:#dfe5ff;font-size:15px}
+
+/* ---- Karlie speaker page ---- */
+.kh{background:var(--blue);color:#fff}
+.kh-in{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(24px,4vw,56px);align-items:stretch;padding-block:clamp(20px,3vw,40px) clamp(36px,5vw,64px)}
+.kh-in>*{min-width:0}
+.kh-txt{display:flex;flex-direction:column;justify-content:space-between}.kh-txt>.back{align-self:flex-start;margin-bottom:auto}
+.kh-eye{font:500 12px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#cfd9ff;margin:26px 0 0}
+.kh-h{font-size:clamp(46px,6.4vw,104px);line-height:.88;margin:16px 0 0}
+.kh-h .ink{color:var(--ink)}
+.kh-sub{font-size:clamp(16px,1.4vw,19px);color:#e6ebff;max-width:56ch;margin:22px 0 26px}
+.kh-ph{border-radius:12px;overflow:hidden;min-height:460px;background:#13299a}
+.kh-ph img{width:100%;height:100%;object-fit:cover;display:block}
+.kstats{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:-28px;position:relative}
+.kstats span{background:#fff;border:1.5px solid var(--ink);border-radius:10px;padding:16px 18px}
+.kstats b{display:block;font:900 clamp(34px,3.6vw,56px)/.9 var(--disp)}
+.kstats small{display:block;margin-top:6px;color:var(--mute);font-size:13px}
+.ksplit{display:grid;grid-template-columns:.7fr 1.3fr;gap:clamp(24px,4vw,64px);align-items:start}
+.ksplit>*{min-width:0}
+.kport{width:100%;border-radius:12px;display:block;aspect-ratio:1;object-fit:cover}
+.kprose p{font-size:17px;line-height:1.6;color:var(--mute);margin:0 0 14px}
+.kprose .klead{font-size:clamp(20px,2vw,26px);line-height:1.35;color:var(--ink);font-weight:600}
+.kstory{background:var(--ink);color:#fff}
+.kstory h2{font-size:clamp(44px,6vw,96px);margin:10px 0 30px}
+.kcols{columns:2 340px;column-gap:48px}
+.kcols p{break-inside:avoid;margin:0 0 16px;color:#cfd2da;font-size:17px;line-height:1.6}
+.kq{font-size:clamp(32px,4.4vw,68px);line-height:.95;color:#fff;margin:36px 0 0;padding-left:22px;border-left:6px solid var(--blue);max-width:22ch}
+.kintro{color:var(--mute);font-size:17px;margin:-8px 0 24px}
+.talks{border-top:1.5px solid var(--ink)}
+.talk{border-bottom:1.5px solid var(--ink)}
+.talk summary{display:flex;gap:20px;align-items:baseline;padding:22px 0;cursor:pointer;list-style:none}
+.talk summary::-webkit-details-marker{display:none}
+.talk .tn{font:500 13px var(--mono);color:var(--blue);min-width:2.5em}
+.talk summary b{display:block;font-size:clamp(28px,3.4vw,52px);line-height:.95}
+.talk summary em{display:block;font-style:normal;color:var(--mute);margin-top:8px;font-size:17px}
+.talk[open] summary b{color:var(--blue)}
+.tb{padding:0 0 28px calc(2.5em + 20px);max-width:80ch}
+.tb p{color:var(--mute);line-height:1.6}
+.tb ul{margin:8px 0 14px;padding-left:20px}.tb li{margin:6px 0}
+.tfor{font-size:15px}.tfor b{color:var(--ink)}
+.also{margin-top:36px}
+.also-g{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:10px}
+.also-g>div{border:1.5px solid #e3e5ea;border-radius:12px;padding:20px}
+.also-g b{font-size:18px}.also-g p{color:var(--mute);margin:8px 0 0;line-height:1.55}
+.ways{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.ways>div{background:var(--soft);border-radius:12px;padding:20px}
+.ways b{font:800 26px/1 var(--disp);text-transform:uppercase}
+.ways p{color:var(--mute);margin:8px 0 0}
+.khl{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(24px,4vw,64px)}
+.khl>*{min-width:0}
+.khl h2{font-size:clamp(40px,5vw,80px);margin:0 0 18px}
+.hl{list-style:none;margin:0;padding:0}
+.hl li{padding:14px 0 14px 28px;border-top:1px solid #e3e5ea;position:relative;font-size:17px}
+.hl li::before{content:"✦";position:absolute;left:0;color:var(--blue)}
+.heard{background:var(--soft);border-radius:12px;padding:26px;align-self:start}
+.hlist{font:800 clamp(22px,2.2vw,30px)/1.15 var(--disp);text-transform:uppercase;margin:8px 0 0}
+.kbook{background:var(--blue);color:#fff;padding-block:clamp(48px,7vw,96px)}
+.kbook h2{font-size:clamp(46px,7vw,112px);line-height:.88;margin:0 0 18px}
+.kbook p{color:#e6ebff;max-width:60ch;font-size:18px}
+.ksmall{font-size:14px!important;margin-top:18px}.ksmall a{color:#fff;text-decoration:underline}
+.bios{display:grid;grid-template-columns:.8fr 1.2fr;gap:14px}
+.bios>div{border:1.5px solid #e3e5ea;border-radius:12px;padding:22px}
+.bh{display:flex;justify-content:space-between;align-items:center}
+.cpy{border:1.5px solid var(--ink);background:#fff;border-radius:6px;padding:6px 12px;font-weight:600;cursor:pointer}
+.bt,.bt p{color:var(--mute);line-height:1.6}
+@media(max-width:860px){.kh-in,.ksplit,.khl,.bios,.also-g{grid-template-columns:1fr}.kh-ph{min-height:0;aspect-ratio:4/5}.kstats{grid-template-columns:repeat(2,1fr);margin-top:16px}.kstats span:last-child{grid-column:span 2}.kport{max-width:320px}.tb{padding-left:0}}
+.tscroll{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 0 14px;scrollbar-width:thin;cursor:grab}
+.tcard{flex:0 0 min(380px,82%);scroll-snap-align:start;background:var(--ink);color:#fff;border-radius:14px;padding:26px;min-height:300px;display:flex;flex-direction:column;gap:12px;transition:background .25s}
+.tcard:nth-child(even){background:var(--blue)}
+.tcard .tn{font:500 13px var(--mono);color:#9fb0ff}
+.tcard:nth-child(even) .tn{color:#dfe5ff}
+.tcard b{font-size:clamp(34px,3.2vw,48px);line-height:.92;text-transform:uppercase}
+.tcard p{margin:0;color:#dfe2ea;font-size:17px;line-height:1.45}
+.tcard small{margin-top:auto;font:500 11px/1.5 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:#aab3c8}
+.tcard:nth-child(even) small{color:#dfe5ff}
+.thint{font:500 12px var(--mono);color:var(--mute);margin:4px 0 0}
+.alsot{font:800 clamp(20px,2vw,26px)/1.2 var(--disp);text-transform:uppercase;margin:6px 0 0}
 </style>
 
 </head>
@@ -892,22 +968,117 @@ img.tp.fit[src*="povtravel"]{background:#fff}
   </div>
 </div>
 <div class="page" data-page="t-karlie" hidden>
-  <div class="wrap">
-    <a class="back" href="#talent">← All talent</a>
-    <div class="prof">
-      <div class="ph g2 hov"><img class="tp" src="img/talent/karlie-speaking.jpg" alt="Karlie Cummins speaking at an event" style="object-position:center 20%"></div>
-      <div>
-        <p class="tag live"><b></b>Public Figure · Founder &amp; Speaker</p>
-        <h1 class="D" style="margin-top:14px">Karlie<br><span class="blue">Cummins</span></h1>
-        <p class="pblurb">Karlie Cummins is the founder of Bali Buddies, the insider guide she started in 2012 as a Facebook page answering friends' travel questions and grew into one of the best-known names in Bali travel. An Australian who moved to Sanur full time in 2017, she has spent more than a decade building a media brand, a community and a business around one destination, working alongside Bali's hospitality businesses and the Tourism Board, and acting as a go-to voice for Australian media on all things Bali. She also founded Indobuddies, covering wider Indonesia, and hosts the Bali Insiders podcast.</p>
-        <div class="handles"><span><b>2012</b><small>Founded Bali Buddies</small></span><span><b>188K</b><small>Bali Buddies on IG</small></span><span><b>10+ yrs</b><small>Building in Bali</small></span></div>
-        <p class="lh2">Book Karlie for</p><div class="niches"><span>Keynotes &amp; panels</span><span>Podcasts &amp; media</span><span>Destination &amp; tourism marketing</span><span>Building a media brand</span><span>Expat business in Bali</span><span>Brand partnerships</span></div>
-        <p class="lh2">Find Karlie</p><div class="socs"><a class="soc" href="https://www.instagram.com/karlielovesbali/" target="_blank" rel="noopener"><small>Instagram</small><b>@karlielovesbali</b><i>↗</i></a><a class="soc" href="https://www.linkedin.com/in/karliecummins/" target="_blank" rel="noopener"><small>LinkedIn</small><b>Karlie Cummins</b><i>↗</i></a><a class="soc" href="https://balibuddies.com" target="_blank" rel="noopener"><small>Website</small><b>balibuddies.com</b><i>↗</i></a></div>
-        <div class="acts" style="margin-top:26px"><a class="pill b" href="mailto:talent@afaragency.com?subject=Speaking%20enquiry%20-%20Karlie%20Cummins">Book Karlie to speak →</a><a class="pill g" href="mailto:talent@afaragency.com?subject=Enquiry%20about%20Karlie%20Cummins">Other enquiries →</a></div>
-        <p class="tmail">To work with Karlie, email <a href="mailto:talent@afaragency.com">talent@afaragency.com</a></p>
-      </div>
+  <section class="kh"><div class="wrap kh-in">
+    <div class="kh-txt">
+      <a class="back" href="#talent" style="color:#cfd9ff">← All talent</a>
+      <p class="kh-eye">Keynote speaker · MC · Serial media entrepreneur</p>
+      <h1 class="D kh-h">The relief teacher who <span class="ink">accidentally</span> built a media company.</h1>
+      <p class="kh-sub">Karlie Cummins turned a girls' trip to Bali into Bali Buddies and Indo Buddies, now reaching 6 million people a month. She had no plan, no business degree and a whole lot of nerve. Now she brings that story, and that energy, to your stage.</p>
+      <div class="acts"><a class="pill w" href="#k-book">Book Karlie →</a><a class="pill o" href="mailto:talent@afaragency.com?subject=Speaker%20sheet%20request%20-%20Karlie%20Cummins">Request speaker sheet →</a></div>
     </div>
-  </div>
+    <div class="kh-ph"><img src="img/talent/karlie-stage.jpg" alt="Karlie Cummins speaking at an event" style="object-position:30% 30%"></div>
+  </div></section>
+
+  <div class="kstats wrap"><span><b>6M</b><small>Monthly audience</small></span><span><b>500+</b><small>Clients</small></span><span><b>14 yrs</b><small>In business</small></span><span><b>450</b><small>Guests at her annual industry party</small></span><span><b>2</b><small>Media brands, and counting</small></span></div>
+
+  <section class="blk"><div class="wrap ksplit">
+    <div><img class="kport" src="img/talent/karlie.jpg" alt="Karlie Cummins"></div>
+    <div>
+      <p class="nlab">Meet Karlie</p>
+      <div class="kprose">
+        <p class="klead">Karlie Cummins is a serial media entrepreneur, the founder of Bali Buddies and Indo Buddies, and Bali's best-connected Australian.</p>
+        <p>In 2012 she was relief teaching in a central Queensland mining town. Today she runs a media company with a team of 15 and an audience of 6 million a month, working with more than 500 hotels, airlines, tourism boards and brands across Australia and Indonesia.</p>
+        <p>She built it all on people. Showing up. Remembering names. Wearing colour so nobody forgot her. Treating every client like a friend, and throwing the Bali industry's party of the year to say thank you.</p>
+        <p>On stage, Karlie is warm, funny, honest and impossible to forget. Audiences leave with real lessons, and the feeling that they can back themselves too.</p>
+      </div>
+      <div class="socs" style="margin-top:22px"><a class="soc" href="https://www.instagram.com/karlielovesbali/" target="_blank" rel="noopener"><small>Instagram</small><b>@karlielovesbali</b><i>↗</i></a><a class="soc" href="https://www.linkedin.com/in/karliecummins/" target="_blank" rel="noopener"><small>LinkedIn</small><b>Karlie Cummins</b><i>↗</i></a><a class="soc" href="https://balibuddies.com" target="_blank" rel="noopener"><small>Website</small><b>balibuddies.com</b><i>↗</i></a></div>
+    </div>
+  </div></section>
+
+  <section class="blk kstory"><div class="wrap">
+    <p class="nlab" style="color:#cfd9ff">Her story</p>
+    <h2 class="D">The accidental business</h2>
+    <div class="kcols">
+      <p>In 2012, Karlie was relief teaching in a town of 10,000 people in central Queensland. Her husband worked in the mine. Her kids were small. Not exactly the startup scene.</p>
+      <p>Every year her mums' group took a girls' trip. One year she talked them into Bali, and planned it so well that a friend said she should make a business out of it. So she started a Facebook page for her buddies.</p>
+      <p>She learned business by asking. When she asked a friend with villas for a commission, he laughed: "That's called being a travel agent, Karlie." When brands asked for her rate card, she had to find out what one was. Her first paid post earned $250, and she couldn't believe someone would pay her for something that cost her nothing.</p>
+      <p>For years she gave her time away on purpose. She went to two or three events a night, gave advice for free, and worked with clients who hadn't signed yet. It was the best investment she ever made.</p>
+      <p>In 2017, at 37, she sold up and moved her family to Bali with a suitcase each. When COVID closed the borders and her Australian audience disappeared overnight, her team explored Indonesia instead, and she launched a second media brand in tourism's most uncertain moment.</p>
+      <p>Today, Bali Buddies and Indo Buddies reach 6 million people a month. And she still hires teachers.</p>
+    </div>
+    <blockquote class="D kq">"I didn't leave teaching. I just found a bigger classroom."</blockquote>
+  </div></section>
+
+  <section class="blk"><div class="wrap">
+    <div class="sh"><h2 class="D">Signature talks</h2></div>
+    <p class="kintro">Every talk is tailored to your event through a briefing call, and each can run as a keynote or a hands-on workshop.</p>
+    <div class="tscroll"><article class="tcard"><span class="tn">01</span><b class="D">The Accidental Business</b><p>How a relief teacher turned a girls' trip into a media company reaching 6 million people a month.</p><small>Entrepreneurs · Women in business · IWD</small></article><article class="tcard"><span class="tn">02</span><b class="D">Work the Room</b><p>Why people are your best marketing budget.</p><small>Sales & business conferences · Networking · Hospitality</small></article><article class="tcard"><span class="tn">03</span><b class="D">The Lifestyle Business</b><p>Build a business that funds your life, not a life that serves your business.</p><small>Women in business · Remote work · Wellbeing</small></article><article class="tcard"><span class="tn">04</span><b class="D">Tomorrow's Traveller</b><p>What travellers want now, and how to win them.</p><small>Tourism boards · Travel trade · Hotels & airlines</small></article><article class="tcard"><span class="tn">05</span><b class="D">How to Get Talked About</b><p>Build a brand people can't stop talking about, without a big budget.</p><small>Marketing · Small business · Startups</small></article></div><p class="thint">Swipe or drag to see all talks →</p>
+    <div class="also"><p class="nlab">Also available</p><p class="alsot">Know Your Worth (and When to Work for Free) · I Didn't Leave Teaching, I Found a Bigger Classroom</p></div>
+  </div></section>
+
+  <section class="blk" style="padding-top:0"><div class="wrap">
+    <div class="sh"><h2 class="D">Ways to book Karlie</h2></div>
+    <div class="ways">
+      <div><b>Keynote</b><p>20 to 45 minutes, story-led and tailored to your audience</p></div>
+      <div><b>MC &amp; host</b><p>Keeps the room buzzing and connected from start to finish</p></div>
+      <div><b>Panellist or moderator</b><p>Tourism, women in business, entrepreneurship, marketing</p></div>
+      <div><b>Workshop</b><p>60 to 90 minutes, practical and interactive</p></div>
+      <div><b>Retreats &amp; brand trips</b><p>Hosted experiences in Bali and Indonesia for teams, clients and creators</p></div>
+      <div><b>Media &amp; podcasts</b><p>Expert commentary on Bali, Indonesia and Australian travellers</p></div>
+      <div><b>Virtual</b><p>Any of the above, online</p></div>
+    </div>
+  </div></section>
+
+  <section class="blk" style="padding-top:0"><div class="wrap khl">
+    <div>
+      <h2 class="D">Highlights</h2>
+      <ul class="hl">
+        <li>Invited by Indonesia's Ministry of Tourism to its Investor Roundtable 2026</li>
+        <li>Resident Expert at United Founders, Indonesia and Southeast Asia's vetted founder community</li>
+        <li>Brought Channel 9's TODAY show to Bali</li>
+        <li>Led PR that landed FINNS Beach Club in 100+ outlets, including the Sydney Morning Herald, news.com.au and the New York Post</li>
+        <li>Launched Virgin Australia's first international flight from Canberra with FINNS Beach Club</li>
+        <li>Hosted an Australian media showcase for 35 media and influencers at Sydney's Museum of Contemporary Art</li>
+        <li>Founder of Bali Women in Business and Jakarta Women in Business</li>
+        <li>Panellist on impact.com's APAC Travel Webinar</li>
+        <li>Partner on Access Indonesia, an Indonesia–Australia program making Bali easier for travellers with mobility needs</li>
+      </ul>
+    </div>
+    <div class="heard">
+      <p class="nlab">As heard on</p>
+      <p class="hlist">The Lazy CEO with Jane Lu · Where2FromHere · Natural Genius · Bali Interiors Stories · Bali Insiders (co-host)</p>
+      <p class="nlab" style="margin-top:28px">As featured in</p>
+      <p class="hlist">Tourism Watch · Beauticate · CanvasRebel · Women Who Shape Bali · Dine &amp; Wine Bali</p>
+    </div>
+  </div></section>
+
+  <section class="blk" style="padding-top:0"><div class="wrap">
+    <div class="sh"><h2 class="D">FAQs</h2></div>
+    <div class="faq">
+      <details><summary>Can Karlie tailor a talk to our event?</summary><p>Yes. Every booking starts with a briefing call so the talk fits your audience, theme and goals.</p></details>
+      <details><summary>Where is Karlie based?</summary><p>Bali. She travels across Australia, Asia and beyond, and presents virtually too.</p></details>
+      <details><summary>Can she MC our event?</summary><p>Absolutely. She hosts her own event series and the Bali industry's biggest annual party. Working a room is what she does best.</p></details>
+      <details><summary>Can she host our team or clients in Bali?</summary><p>Yes. Karlie designs and hosts brand trips, famils and retreats across Bali and Indonesia.</p></details>
+      <details><summary>How much does Karlie charge?</summary><p>Fees depend on format, location and length. Send us your event details and we'll come back with a proposal.</p></details>
+    </div>
+  </div></section>
+
+  <section class="kbook" id="k-book"><div class="wrap kbook-in">
+    <div>
+      <h2 class="D">Bring Karlie to your event</h2>
+      <p>Need a keynote that lifts the room, an MC who keeps it buzzing, or a workshop your team will actually use? Email us your event date, location, audience size and format, and we'll come back with availability and a proposal.</p>
+      <div class="acts"><a class="pill w" href="mailto:talent@afaragency.com?subject=Speaking%20enquiry%20-%20Karlie%20Cummins&body=Name%3A%0AOrganisation%3A%0AEvent%20name%3A%0AEvent%20date%3A%0ALocation%3A%0AAudience%20size%3A%0AFormat%20(keynote%20%2F%20MC%20%2F%20panel%20%2F%20workshop%20%2F%20other)%3A%0AMessage%3A%0A">Send enquiry →</a></div>
+      <p class="ksmall">Karlie Cummins is represented by AFAR Agency · <a href="mailto:talent@afaragency.com">talent@afaragency.com</a></p>
+    </div>
+  </div></section>
+
+  <section class="blk"><div class="wrap">
+    <div class="sh"><h2 class="D">Bios for organisers</h2></div>
+    <div class="bios">
+      <div><div class="bh"><p class="nlab">Short bio · 50 words</p><button type="button" class="cpy">Copy</button></div><p class="bt">Karlie Cummins is a serial media entrepreneur, speaker and MC. A former Queensland teacher, she accidentally turned a Facebook page into Bali Buddies and Indo Buddies, travel media brands reaching 6 million people a month. Bali's best-connected Australian, she has built a 500-client business on one belief: people are the business.</p></div>
+      <div><div class="bh"><p class="nlab">Long bio · 150 words</p><button type="button" class="cpy">Copy</button></div><div class="bt"><p>Karlie Cummins is a serial media entrepreneur, keynote speaker and MC, and the founder of Bali Buddies and Indo Buddies.</p><p>In 2012 she was relief teaching in a central Queensland mining town when she planned a girls' trip to Bali so well that her friends told her to make it a business. A Facebook page "for her buddies" became a media company with a team of 15, an audience of 6 million a month and more than 500 clients across hotels, airlines, tourism boards and brands. In 2017, at 37, she moved her family to Bali with a suitcase each.</p><p>Karlie has been invited by Indonesia's Ministry of Tourism to its Investor Roundtable, is a Resident Expert at United Founders, and has appeared on The Lazy CEO with Jane Lu. Known as a vibe maker, she believes your best marketing budget is people.</p></div></div>
+    </div>
+  </div></section>
 </div>
 <div class="page" data-page="t-balibuddies" hidden>
   <div class="wrap">
@@ -1033,7 +1204,7 @@ document.querySelectorAll('.logo-slot').forEach(s=>s.innerHTML=LOGO);
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* ---- roster data (one place to edit) ---- */
-const TALENT=[{"n": "Sophie Lauren Mills", "t": "Public Figure", "k": "public", "g": "g1", "link": "#t-sophie", "img": "sophie", "niche": "Love Island AU \u00b7 Fashion & Beauty \u00b7 Young Mum & Family"},{"n": "Maddison Lambert", "t": "Digital Creator", "k": "creator", "g": "g2", "link": "#t-maddison", "img": "maddison", "niche": "Travel Hacks \u00b7 Young Mum & Family"},{"n": "Ondreaz Lopez", "t": "Public Figure", "k": "public", "g": "g4", "link": "#t-ondreaz", "img": "ondreaz", "niche": "Entertainment \u00b7 Fitness \u00b7 Young Dad & Family"},{"n": "Karlie Cummins", "t": "Public Figure", "k": "public", "g": "g2", "link": "#t-karlie", "img": "karlie", "niche": "Entrepreneur \u00b7 Speaker"},{"n": "Jetsetting Jacki", "t": "Digital Creator", "k": "creator", "g": "g3", "link": "#t-jacki", "img": "jacki", "niche": "Travel \u00b7 Southeast Asia"},{"n": "Montana On Tour", "t": "Digital Creator", "k": "creator", "g": "g6", "link": "#t-montana", "img": "montana", "niche": "Travel \u00b7 Food"},{"n": "Isabella Duric", "t": "Digital Creator", "k": "creator", "g": "g2", "link": "#t-isabella", "img": "isabella", "niche": "Fashion \u00b7 Lifestyle"},{"n": "Bali Buddies", "t": "Media Brand", "k": "media", "g": "g4", "link": "#t-balibuddies", "img": "balibuddies", "niche": "Bali \u00b7 Travel"},{"n": "Our POV Travel", "t": "Media Brand", "k": "media", "g": "g3", "link": "#t-povtravel", "img": "povtravel", "niche": "Travel \u00b7 Destinations"}];
+const TALENT=[{"n": "Sophie Lauren Mills", "t": "Public Figure", "k": "public", "g": "g1", "link": "#t-sophie", "img": "sophie", "niche": "Love Island AU \u00b7 Fashion & Beauty \u00b7 Young Mum & Family"},{"n": "Maddison Lambert", "t": "Digital Creator", "k": "creator", "g": "g2", "link": "#t-maddison", "img": "maddison", "niche": "Travel Hacks \u00b7 Young Mum & Family"},{"n": "Ondreaz Lopez", "t": "Public Figure", "k": "public", "g": "g4", "link": "#t-ondreaz", "img": "ondreaz", "niche": "Entertainment \u00b7 Fitness \u00b7 Young Dad & Family"},{"n": "Karlie Cummins", "t": "Public Figure", "k": "public", "g": "g2", "link": "#t-karlie", "img": "karlie", "niche": "Keynote Speaker \u00b7 MC \u00b7 Entrepreneur"},{"n": "Jetsetting Jacki", "t": "Digital Creator", "k": "creator", "g": "g3", "link": "#t-jacki", "img": "jacki", "niche": "Travel \u00b7 Southeast Asia"},{"n": "Montana On Tour", "t": "Digital Creator", "k": "creator", "g": "g6", "link": "#t-montana", "img": "montana", "niche": "Travel \u00b7 Food"},{"n": "Isabella Duric", "t": "Digital Creator", "k": "creator", "g": "g2", "link": "#t-isabella", "img": "isabella", "niche": "Fashion \u00b7 Lifestyle"},{"n": "Bali Buddies", "t": "Media Brand", "k": "media", "g": "g4", "link": "#t-balibuddies", "img": "balibuddies", "niche": "Bali \u00b7 Travel"},{"n": "Our POV Travel", "t": "Media Brand", "k": "media", "g": "g3", "link": "#t-povtravel", "img": "povtravel", "niche": "Travel \u00b7 Destinations"}];
 const GROUPS=[['creator','Digital Creators','Creators working across fashion, lifestyle, travel, beauty, culture and more.'],['media','Media Brands','Established media platforms, blogs and digital publications with engaged audiences and strong editorial perspectives.'],['public','Public Figures','Personalities, speakers, founders and public figures working across media, business and culture.']];
 const TPOS={"sophie": "center 20%", "maddison": "center 30%", "ondreaz": "center 35%", "jacki": "center 40%", "montana": "center 30%", "isabella": "center 25%", "balibuddies": "contain", "povtravel": "contain", "karlie": "center 25%"};const TIMG=(k,n)=>TPOS[k]==='contain'?`<img class="tp fit" src="img/talent/${k}.jpg" alt="${n}" loading="lazy">`:`<img class="tp" src="img/talent/${k}.jpg" alt="${n}" loading="lazy" style="object-position:${TPOS[k]}">`;
 const card=(p)=>`<div class="card hov"><a href="${p.link||'#talent'}" data-cur="Profile" class="ph ${p.g}" style="display:block">${p.img?TIMG(p.img,p.n):'<span class="bars"><i></i><i></i><i></i></span><span class="lbl">Photo</span>'}</a><div class="meta"><div><strong>${p.n}</strong><span class="tag">${p.niche}</span></div><a class="arrow" href="${p.link||'#talent'}" aria-label="View ${p.n}">↗</a></div></div>`;
@@ -1108,6 +1279,9 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>{k=(k
 
 /* fill headline windows with roster photos */
 (()=>{const P=['ondreaz','isabella','jacki','montana','maddison'];document.querySelectorAll('.D .pic').forEach((el,i)=>{el.style.backgroundImage=`url(img/talent/${P[i%P.length]}.jpg)`})})();
+
+document.querySelectorAll('.cpy').forEach(b=>b.onclick=()=>{const t=b.closest('div').parentElement.querySelector('.bt').innerText;navigator.clipboard&&navigator.clipboard.writeText(t);b.textContent='Copied ✓';setTimeout(()=>b.textContent='Copy',1600)});
+(()=>{document.querySelectorAll('.tscroll').forEach(el=>{let d=false,x=0,l=0;el.addEventListener('mousedown',e=>{d=true;x=e.pageX;l=el.scrollLeft;el.style.scrollSnapType='none'});addEventListener('mouseup',()=>{if(d){d=false;el.style.scrollSnapType=''}});el.addEventListener('mousemove',e=>{if(d){e.preventDefault();el.scrollLeft=l-(e.pageX-x)}})})})();
 /* ---- rolling word ---- */
 const reel=document.querySelector('#roll .reel');let ri=0;
 if(reel&&!reduce){const rn=reel.children.length;setInterval(()=>{ri++;reel.style.transition='';reel.style.transform=`translateY(${-ri*.86}em)`;if(ri===rn-1)setTimeout(()=>{reel.style.transition='none';reel.style.transform='translateY(0)';ri=0},1000)},2200)}
