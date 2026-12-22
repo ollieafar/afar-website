@@ -1278,7 +1278,7 @@ if(gl){const L=gl.getTotalLength();const pt0=q=>gl.getPointAtLength(L*q).x/1200;
 if(!reduce)document.querySelectorAll('.svc').forEach(c=>{let t;c.addEventListener('mouseenter',()=>{const ph=c.querySelector('.ph');t=setInterval(()=>{const h=document.createElement('span');h.className='flike';h.textContent='♥';h.style.setProperty('--x',(Math.random()*40-30)+'px');ph.appendChild(h);setTimeout(()=>h.remove(),1900)},260)});c.addEventListener('mouseleave',()=>clearInterval(t))});
 
 /* ---- designed graphics for service images (talent left as photo slot) ---- */
-const GFX=['<div class="gx-roster">'+['isabella','maddison','ondreaz','jacki','montana','sophie'].map(k=>`<span style="background-image:url(img/talent/${k}.jpg)"></span>`).join('')+'<b>Our roster</b></div>',
+const GFX=['<div class="gx-roster">'+['isabella','maddison','ondreaz','montana','jacki','sophie'].map(k=>`<span style="background-image:url(img/talent/${k}.jpg)"></span>`).join('')+'<b>Our roster</b></div>',
  '<div class="gx-frames"><span><i>@creator</i></span><span><i>@creator</i></span><span><i>@creator</i></span></div>',
  '<div class="gx-x"><span class="c"></span><span class="c"></span><b>Brand<em>×</em>Talent</b></div>',
  '<div class="gx-poster"><span class="rays"></span><svg class="star" viewBox="0 0 100 100"><path fill="#fff" d="M50 0 58 42 100 50 58 58 50 100 42 58 0 50 42 42Z"/></svg><b>Idea<br>→ Moment</b></div>',
