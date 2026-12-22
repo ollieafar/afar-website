@@ -211,8 +211,14 @@ section.blk{padding-block:clamp(70px,9vw,120px)}
 .fb{font:700 12px var(--body);padding:8px 12px;border-radius:999px;border:0;background:var(--ink);color:#fff;cursor:pointer;flex:none;transition:transform .15s}
 .fb:active{transform:scale(.92)}
 .fb.on{background:var(--soft);color:var(--ink)}
-.card.join .ph{background:var(--soft);color:var(--ink);display:grid;place-items:center;border:1.5px dashed #c9ccd3}
-.card.join .ph b{font:900 64px/1 var(--disp)}
+.card.join .ph{background:var(--blue);color:#fff;display:flex;flex-direction:column;justify-content:space-between;padding:26px;text-decoration:none;transition:background .25s}
+.card.join .ph:hover{background:var(--ink)}
+.card.join .jk{font:600 11px/1 var(--mono,monospace);letter-spacing:.14em;text-transform:uppercase;opacity:.8}
+.card.join .jh{display:block;font:900 clamp(30px,2.8vw,44px)/.95 var(--disp);text-transform:uppercase;margin:0;overflow-wrap:anywhere}
+.card.join .jp{display:block}
+.card.join .jp{font:500 15px/1.45 var(--body);margin:14px 0 0;opacity:.9;max-width:26ch}
+.card.join .jb{align-self:flex-start;border:1.5px solid #fff;border-radius:999px;padding:10px 16px;font:600 14px/1 var(--body);transition:background .2s,color .2s}
+.card.join .ph:hover .jb{background:#fff;color:var(--ink)}
 .card.hide{display:none}
 /* founder */
 .founder{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(24px,5vw,70px);align-items:center}
@@ -1217,9 +1223,9 @@ const TALENT=[{"n": "Sophie Lauren Mills", "t": "Public Figure", "k": "public", 
 const GROUPS=[['creator','Digital Creators','Creators working across fashion, lifestyle, travel, beauty, culture and more.'],['media','Media Brands','Established media platforms, blogs and digital publications with engaged audiences and strong editorial perspectives.'],['public','Public Figures','Personalities, speakers, founders and public figures working across media, business and culture.']];
 const TPOS={"sophie": "center 20%", "maddison": "center 30%", "ondreaz": "center 35%", "jacki": "center 40%", "montana": "center 30%", "isabella": "center 25%", "jas": "center 20%", "balibuddies": "contain", "povtravel": "contain", "karlie": "center 25%"};const TIMG=(k,n)=>TPOS[k]==='contain'?`<img class="tp fit" src="img/talent/${k}.jpg" alt="${n}" loading="lazy">`:`<img class="tp" src="img/talent/${k}.jpg" alt="${n}" loading="lazy" style="object-position:${TPOS[k]}">`;
 const card=(p)=>`<div class="card hov"><a href="${p.link||'#talent'}" data-cur="Profile" class="ph ${p.g}" style="display:block">${p.img?TIMG(p.img,p.n):'<span class="bars"><i></i><i></i><i></i></span><span class="lbl">Photo</span>'}</a><div class="meta"><div><strong>${p.n}</strong><span class="tag">${p.niche}</span></div><a class="arrow" href="${p.link||'#talent'}" aria-label="View ${p.n}">↗</a></div></div>`;
-const join=(t,s)=>`<div class="card join"><a href="#representation" class="ph" data-cur="Apply"><span style="display:grid;justify-items:center;gap:8px"><b>+</b><span class="tag">${t}</span></span></a><div class="meta"><div><strong>Join the roster</strong><span class="tag">${s}</span></div></div></div>`;
+const join=(t,s)=>`<div class="card join"><a href="#representation" class="ph" data-cur="Let's talk"><span class="jk">Join AFAR</span><span><span class="jh">Looking for representation?</span><span class="jp">${t}</span></span><span class="jb">Let's connect →</span></a><div class="meta"><div><strong>Join the roster</strong><span class="tag">${s}</span></div></div></div>`;
 document.getElementById('homeTal').innerHTML=TALENT.map(card).join('');
-document.getElementById('groups').innerHTML=`<div class="tal" id="allTal">${TALENT.map(p=>card(p).replace('<div class="card hov"',`<div class="card hov" data-k="${p.k}"`)).join('')}${join('Creators, media brands, public figures','Apply for representation')}</div>`;
+document.getElementById('groups').innerHTML=`<div class="tal" id="allTal">${TALENT.map(p=>card(p).replace('<div class="card hov"',`<div class="card hov" data-k="${p.k}"`)).join('')}${join('Creators, media brands and public figures, we\'d love to hear from you.','Representation & enquiries')}</div>`;
 document.querySelectorAll('#filters button').forEach(b=>{
   const f=b.dataset.f;
   b.onclick=()=>{document.querySelectorAll('#filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));
